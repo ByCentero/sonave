@@ -1,0 +1,29 @@
+<div align="center">
+
+[![SONAVE](img/tarjeta.jpg)](https://mandabal.github.io/sonave/)
+
+# SONAVE
+
+**Vuela por dentro de la música.** Tú sigues el hilo de luz, y tu vuelo toca la melodía.
+
+### [Descargar para Windows o Linux](https://mandabal.github.io/sonave/)
+
+</div>
+
+| | |
+|---|---|
+| ![Vuelo por el túnel de órgano](img/vuelo-1.webp) | ![Vuelo entre faroles, con un eclipse](img/vuelo-5.webp) |
+| ![El Cisne en el hangar](img/nave-1.webp) | ![La Manta en el hangar](img/nave-7.webp) |
+
+- Doce piezas que ya te sabes, de Beethoven a El vito.
+- Diez naves, cada una con su sonido y su carácter, y diez pinturas que se ganan volando.
+- Un hangar, un taller para componer tus melodías y retos para mandar a tus amigos.
+- Se actualiza solo y conserva tus récords. Sin internet se juega igual.
+
+Es gratis, sin cuentas, anuncios ni compras. Se juega en ordenador, con teclado. **Tiene luces que parpadean.**
+
+¿Algo falla? [Cuéntalo aquí](https://github.com/MANDABAL/sonave/issues) y di qué sistema usas.
+
+---
+
+SONAVE © 2026 Centero. Todos los derechos reservados. Este repositorio lleva la página y las descargas; el código del juego no es público.
