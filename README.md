@@ -1,12 +1,12 @@
 <div align="center">
 
-[![SONAVE](img/tarjeta.jpg)](https://mandabal.github.io/sonave/)
+[![SONAVE](img/tarjeta.jpg)](https://bycentero.github.io/sonave/)
 
 # SONAVE
 
 **Vuela por dentro de la música.** Tú sigues el hilo de luz, y tu vuelo toca la melodía.
 
-### [Descargar para Windows o Linux](https://mandabal.github.io/sonave/)
+### [Descargar para Windows o Linux](https://bycentero.github.io/sonave/)
 
 </div>
 
@@ -22,7 +22,7 @@
 
 Es gratis, sin cuentas, anuncios ni compras. Se juega en ordenador, con teclado. **Tiene luces que parpadean.**
 
-¿Algo falla? [Cuéntalo aquí](https://github.com/MANDABAL/sonave/issues) y di qué sistema usas.
+¿Algo falla? [Cuéntalo aquí](https://github.com/ByCentero/sonave/issues) y di qué sistema usas.
 
 ---
 
