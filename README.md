@@ -20,7 +20,8 @@
 | ![El Cisne en el hangar](img/nave-1.webp) | ![La Manta en el hangar](img/nave-7.webp) |
 
 - Doce piezas que ya te sabes, de Beethoven a El vito.
-- Diez naves, cada una con su sonido y su carácter, y diez pinturas que se ganan volando.
+- Un concierto de Nochebuena: cuatro villancicos entre abetos nevados.
+- Diez naves, cada una con su sonido y su carácter, y pinturas que se ganan volando.
 - El túnel se divide: un camino sereno o uno bravo, con más muros y notas dobles.
 - Un hangar, un taller para componer tus melodías y retos para mandar a tus amigos.
 - Se actualiza solo y conserva tus récords. Sin internet se juega igual.
