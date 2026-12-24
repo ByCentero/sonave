@@ -49,6 +49,10 @@ h1{font-weight:400;font-size:clamp(58px,11vw,132px);line-height:1;letter-spacing
 .reglas{position:relative;z-index:1;margin-top:-110px;display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:28px 48px;align-items:start}
 .reglas p{color:var(--gris)}.reglas b{display:block;color:var(--luz);font-weight:400;font-size:24px;line-height:1.2;margin-bottom:6px}
 
+.caminos{padding-top:110px}
+.caminos>img{display:block;width:100%;height:min(78vh,760px);object-fit:cover;-webkit-mask-image:linear-gradient(#0000,#000 16%,#000 74%,#0000);mask-image:linear-gradient(#0000,#000 16%,#000 74%,#0000)}
+.caminos .dentro{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:28px 48px;align-items:start}
+.caminos p{color:var(--gris)}.caminos b{display:block;font-weight:400;font-size:24px;line-height:1.2;margin-bottom:6px}.sereno{color:#6fd6c9}.bravo{color:#d3a4f7}
 .hangar{padding-top:120px}
 .hangar .dentro{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:20px 52px;align-items:center}
 .hangar h2{grid-column:1/-1}
@@ -82,7 +86,7 @@ footer a{display:inline-block;padding-block:10px}
  header{align-items:end}header::after{background:linear-gradient(0deg,#0b0c16 30%,#0b0c16b8 60%,#0b0c1600 90%)}
  header video{height:62%;object-position:72% 50%}header .dentro{padding-top:42svh}
  .boton{flex:1 1 230px}.lema{margin-block:18px 22px}
- .reglas,.pasos,.hangar .dentro{grid-template-columns:minmax(0,1fr)}.reglas{margin-top:-60px}
+ .reglas,.pasos,.caminos .dentro,.hangar .dentro{grid-template-columns:minmax(0,1fr)}.caminos{padding-top:70px}.caminos>img{height:56vh}.reglas{margin-top:-60px}
  .vuelo>img{height:60vh}.mundos{grid-template-columns:1fr 1fr}.hangar,.piezas{padding-top:84px}.instalar{margin-top:84px}#rasgo{min-height:0}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -109,6 +113,14 @@ footer a{display:inline-block;padding-block:10px}
       <h2>El túnel es el instrumento</h2>
       <p><b>Gira y toca</b>Cada nota que coges suena en su sitio. Si fallas, la orquesta se va quedando sin voces.</p>
       <p><b>Esquiva lo rojo</b>Los muros llegan al compás. Salta, roza los bordes y encadena notas para entrar en Éxtasis.</p>
+    </div>
+  </section>
+  <section class="caminos">
+    <img loading="lazy" src="img/caminos.webp" width="1600" height="900" alt="El túnel se divide en dos puertas, una turquesa y otra magenta, con la nave a punto de entrar">
+    <div class="dentro">
+      <h2>El túnel se divide</h2>
+      <p><b class="sereno">Turquesa, sereno</b>Sigue la melodía y respira. Hay menos muros, y si te falta una voz, vuelve.</p>
+      <p><b class="bravo">Magenta, bravo</b>Un paso al lado: más muros y notas que valen el doble. Sin un golpe, hay premio.</p>
     </div>
   </section>
   <section class="hangar">
