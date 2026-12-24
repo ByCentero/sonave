@@ -1,0 +1,15 @@
+name: Algo falla
+description: Cuéntalo en un minuto
+labels: [bug]
+body:
+  - type: textarea
+    id: que
+    attributes: { label: "¿Qué ha pasado?", description: "Qué hacías y qué esperabas. Si puedes, añade una captura." }
+    validations: { required: true }
+  - type: dropdown
+    id: sistema
+    attributes: { label: Sistema, options: [Windows 11, Windows 10, Linux, Otro] }
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes: { label: Versión, description: "Sale abajo a la izquierda en el lanzador.", placeholder: "1.8" }

@@ -8,7 +8,11 @@
 
 ### [Descargar para Windows o Linux](https://bycentero.github.io/sonave/)
 
+[Novedades](https://github.com/ByCentero/sonave/releases) · [Avisar de un fallo](https://github.com/ByCentero/sonave/issues/new/choose)
+
 </div>
+
+![El túnel se divide en dos puertas, turquesa y magenta](img/caminos.webp)
 
 | | |
 |---|---|
@@ -17,6 +21,7 @@
 
 - Doce piezas que ya te sabes, de Beethoven a El vito.
 - Diez naves, cada una con su sonido y su carácter, y diez pinturas que se ganan volando.
+- El túnel se divide: un camino sereno o uno bravo, con más muros y notas dobles.
 - Un hangar, un taller para componer tus melodías y retos para mandar a tus amigos.
 - Se actualiza solo y conserva tus récords. Sin internet se juega igual.
 
@@ -27,3 +32,7 @@ Es gratis, sin cuentas, anuncios ni compras. Se juega en ordenador, con teclado.
 ---
 
 SONAVE © 2026 Centero. Todos los derechos reservados. Este repositorio lleva la página y las descargas; el código del juego no es público.
+
+---
+
+SONAVE es un juego de Centero. © 2026, todos los derechos reservados. Aquí están la página y las descargas; el código del juego no es público.
