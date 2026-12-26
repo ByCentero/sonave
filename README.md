@@ -20,10 +20,10 @@
 | ![El Cisne en el hangar](img/nave-1.webp) | ![La Manta en el hangar](img/nave-7.webp) |
 
 - Doce piezas que ya te sabes, de Beethoven a El vito.
-- Un concierto de Nochebuena: cuatro villancicos entre abetos nevados.
+- La radio: 156 canciones famosas en diez emisoras, con estrellas y misiones.
 - Diez naves, cada una con su sonido y su carácter, y pinturas que se ganan volando.
 - El túnel se divide: un camino sereno o uno bravo, con más muros y notas dobles.
-- Un hangar, un taller para componer tus melodías y retos para mandar a tus amigos.
+- Un hangar, un taller para componer tus melodías y mandárselas a tus amigos.
 - Se actualiza solo y conserva tus récords. Sin internet se juega igual.
 
 Es gratis, sin cuentas, anuncios ni compras. Se juega en ordenador, con teclado. **Tiene luces que parpadean.**
