@@ -8,7 +8,7 @@
 
 ### [Descargar para Windows o Linux](https://bycentero.github.io/sonave/)
 
-[Novedades](https://github.com/ByCentero/sonave/releases) · [Avisar de un fallo](https://github.com/ByCentero/sonave/issues/new/choose)
+[English page](https://bycentero.github.io/sonave/en/) · [Novedades](https://github.com/ByCentero/sonave/releases) · [Avisar de un fallo](https://github.com/ByCentero/sonave/issues/new/choose)
 
 </div>
 
@@ -26,7 +26,7 @@
 - Un hangar, un taller para componer tus melodías y mandárselas a tus amigos.
 - Se actualiza solo y conserva tus récords. Sin internet se juega igual.
 
-Es gratis, sin cuentas, anuncios ni compras. Se juega en ordenador, con teclado. **Tiene luces que parpadean.**
+Es gratis, sin cuentas, anuncios ni compras. Se juega en ordenador, con teclado o mando, en español o en inglés. **Tiene luces que parpadean**, y en Opciones se suavizan.
 
 ¿Algo falla? [Cuéntalo aquí](https://github.com/ByCentero/sonave/issues) y di qué sistema usas.
 

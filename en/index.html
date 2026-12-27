@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SONAVE, a game by Centero</title>
+<meta name="description" content="Fly inside the music. One hundred and seventy-two famous melodies, ten ships that are instruments and a tunnel that plays along with you. Free for Windows and Linux.">
+<meta property="og:title" content="SONAVE">
+<meta property="og:description" content="Fly inside the music. Free for Windows and Linux.">
+<meta property="og:image" content="https://bycentero.github.io/sonave/img/tarjeta.jpg">
+<meta property="og:url" content="https://bycentero.github.io/sonave/en/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0c16">
+<link rel="icon" href="../img/icono.png">
+<link rel="alternate" hreflang="es" href="https://bycentero.github.io/sonave/">
+<link rel="alternate" hreflang="en" href="https://bycentero.github.io/sonave/en/">
+<link rel="alternate" hreflang="x-default" href="https://bycentero.github.io/sonave/en/">
+<style>
+@font-face{font-family:Sonave;src:url(../letras/LiberationSerif-Regular.woff2);font-display:swap}
+@font-face{font-family:Sonave;font-style:italic;src:url(../letras/LiberationSerif-Italic.woff2);font-display:swap}
+:root{color-scheme:dark;--noche:#0b0c16;--luz:#eef0ff;--gris:#b3b9d9;--azul:#7aa2f7;--laton:#e5a45c}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--noche);color:var(--luz);font:18px/1.55 Sonave,Georgia,serif;overflow-x:clip}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3,p{margin:0}
+h2{font-weight:400;font-size:clamp(34px,5vw,56px);line-height:1.05;text-wrap:balance}
+:focus-visible{outline:3px solid var(--laton);outline-offset:4px}
+.dentro{width:min(1200px,100% - 40px);margin-inline:auto}
+
+header{position:relative;min-height:min(100svh,900px);display:grid;align-items:center;overflow:hidden}
+header video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:68% 50%}
+header::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0b0c16f2 0,#0b0c16c4 34%,#0b0c1600 66%),linear-gradient(0deg,#0b0c16 0,#0b0c1600 24%)}
+header .dentro{position:relative;z-index:1;padding-block:56px}
+h1{font-weight:400;font-size:clamp(58px,11vw,132px);line-height:1;letter-spacing:.09em;margin-left:-.04em;background:linear-gradient(#fff 20%,var(--azul));background-clip:text;-webkit-background-clip:text;color:transparent}
+.lengua{position:absolute;z-index:2;top:14px;right:max(20px,(100% - 1200px)/2);padding:10px 4px;text-underline-offset:5px;text-shadow:0 0 12px #0b0c16,0 0 4px #0b0c16}
+.autor{display:flex;align-items:center;gap:14px;color:var(--gris);font-style:italic;margin-top:6px}
+.autor svg{width:132px;fill:none;stroke:var(--luz);stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+.lema{font-size:clamp(21px,2.5vw,28px);line-height:1.35;max-width:25em;margin:28px 0 30px;width:min(100%,520px)}
+.bajar{display:flex;flex-wrap:wrap;gap:14px}
+.boton{display:grid;place-content:center;text-align:center;min-height:72px;padding:10px 46px;text-decoration:none;font-size:23px;line-height:1.15;background:#27325a;clip-path:polygon(22px 0,calc(100% - 22px) 0,100% 50%,calc(100% - 22px) 100%,22px 100%,0 50%);transition:background .2s}
+.boton small{font-size:15px;opacity:.85}
+.boton:hover{background:#354379}
+.boton.tuyo{background:var(--azul);color:#0b0c16}.boton.tuyo:hover{background:#a5c0ff}
+.boton:focus-visible{outline:0;background:#fff;color:#0b0c16}
+.nota{color:var(--gris);font-size:16px;margin-top:18px}
+
+.vuelo{position:relative}
+.vuelo>img{width:100%;height:min(82vh,820px);object-fit:cover}
+.vuelo::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,var(--noche) 2%,#0b0c1600 46%),linear-gradient(180deg,var(--noche),#0b0c1600 18%)}
+.reglas{position:relative;z-index:1;margin-top:-110px;display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:28px 48px;align-items:start}
+.reglas p{color:var(--gris)}.reglas b{display:block;color:var(--luz);font-weight:400;font-size:24px;line-height:1.2;margin-bottom:6px}
+
+.caminos{padding-top:110px}
+.caminos>img{display:block;width:100%;height:min(78vh,760px);object-fit:cover;-webkit-mask-image:linear-gradient(#0000,#000 16%,#000 74%,#0000);mask-image:linear-gradient(#0000,#000 16%,#000 74%,#0000)}
+.caminos .dentro{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:28px 48px;align-items:start}
+.caminos p{color:var(--gris)}.caminos b{display:block;font-weight:400;font-size:24px;line-height:1.2;margin-bottom:6px}.sereno{color:#6fd6c9}.bravo{color:#d3a4f7}
+.hangar{padding-top:120px}
+.hangar .dentro{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:20px 52px;align-items:center}
+.hangar h2{grid-column:1/-1}
+#nave{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;clip-path:polygon(7% 0,93% 0,100% 50%,93% 100%,7% 100%,0 50%)}
+#nombre{font-size:clamp(40px,5vw,64px);font-weight:400;line-height:1}
+#rasgo{color:var(--gris);font-size:21px;min-height:3.2em;margin:12px 0 18px}
+#flota{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 20px}
+#flota button{all:unset;cursor:pointer;min-height:44px;display:flex;align-items:center;color:var(--gris);border-bottom:1px solid #ffffff1f;font-size:19px}
+#flota button:hover{color:var(--luz)}#flota button[aria-pressed=true]{color:var(--laton);border-color:var(--laton)}
+#flota button:focus-visible{outline:3px solid var(--laton)}
+
+.piezas{padding-block:130px 0}
+.mundos{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:36px}
+.mundos img{width:100%;height:clamp(220px,31vw,460px);object-fit:cover}
+#lista{columns:3 260px;column-gap:48px;padding:0;margin:34px 0 0;list-style:none}
+#lista li{break-inside:avoid;padding:9px 0;font-size:21px;line-height:1.25}
+#lista span{display:block;color:var(--gris);font-size:16px}
+
+.instalar{margin-top:120px;background:#151a33;padding-block:84px}
+.pasos{display:grid;grid-template-columns:1fr 1fr;gap:44px 72px;margin-top:36px}
+.pasos h3{font-weight:400;font-size:28px;color:var(--laton)}
+.pasos ol{padding-left:1.2em;margin:12px 0}.pasos li{padding:5px 0 5px 4px}
+.pasos p{color:var(--gris)}
+code{font:15px/1.4 ui-monospace,Consolas,monospace;background:#0b0c16;padding:3px 7px;overflow-wrap:anywhere}
+.bien{margin-top:48px;max-width:46em;color:var(--gris)}
+.bien p+p{margin-top:12px}
+footer{padding-block:44px;color:var(--gris);font-size:16px}
+footer .dentro{display:flex;flex-wrap:wrap;gap:10px 32px;justify-content:space-between}
+footer a{display:inline-block;padding-block:10px}
+@media(max-width:820px){
+ header{align-items:end}header::after{background:linear-gradient(0deg,#0b0c16 30%,#0b0c16b8 60%,#0b0c1600 90%)}
+ header video{height:62%;object-position:72% 50%}header .dentro{padding-top:42svh}
+ .boton{flex:1 1 230px}.lema{margin-block:18px 22px}
+ .reglas,.pasos,.caminos .dentro,.hangar .dentro{grid-template-columns:minmax(0,1fr)}.caminos{padding-top:70px}.caminos>img{height:56vh}.reglas{margin-top:-60px}
+ .vuelo>img{height:60vh}.mundos{grid-template-columns:1fr 1fr}.hangar,.piezas{padding-top:84px}.instalar{margin-top:84px}#rasgo{min-height:0}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+  <video id="fondo" muted loop playsinline poster="../img/fondo.webp" aria-hidden="true"></video>
+  <a class="lengua" href="../" lang="es" hreflang="es">Español</a>
+  <div class="dentro">
+    <h1>SONAVE</h1>
+    <p class="autor">a game by <svg viewBox="-6 8 384 128" role="img" aria-label="Centero"><path d="M66 30C54 6 8 20 10 66C12 108 50 108 72 88C86 78 100 66 94 57C86 50 74 66 78 86C82 104 100 100 112 84C118 74 121 66 122 60C121 76 119 90 117 101C121 80 134 56 144 60C152 64 142 92 148 99C154 102 162 92 168 82C178 62 185 36 189 18C180 50 172 84 178 97C184 104 196 94 204 84C216 76 230 66 224 57C216 50 204 66 208 86C212 104 230 100 242 84C248 74 250 66 252 56C254 65 262 68 271 63C264 78 262 92 268 98C274 102 284 92 290 82C294 64 312 52 319 66C325 84 306 104 295 98C284 90 292 64 311 60C324 58 334 68 352 58"/><path d="M165 49C182 44 198 43 214 40"/><path d="M28 128C130 108 262 108 366 119C330 119 290 122 262 128"/></svg></p>
+    <p class="lema">Fly through the inside of music. You follow the thread of light, and your flight plays the melody.</p>
+    <div class="bajar">
+      <a class="boton" data-so="win" href="https://github.com/ByCentero/sonave/releases/latest/download/SONAVE-instalar-windows.exe">Download for Windows<small>installer, free</small></a>
+      <a class="boton" data-so="linux" href="https://github.com/ByCentero/sonave/releases/latest/download/SONAVE-linux.AppImage">Download for Linux<small>AppImage, free</small></a>
+    </div>
+    <p class="nota">For computers, with a keyboard or a gamepad. Best with headphones.<br>In English and Spanish. It has flashing lights, and you can soften them in Options.</p>
+  </div>
+</header>
+<main>
+  <section>
+    <div class="vuelo"><img src="../img/vuelo-1.webp" width="1280" height="720" alt="The ship Opus flies through a hexagonal tunnel of organ pipes and golden panels, among notes cut like jewels"></div>
+    <div class="dentro reglas">
+      <h2>The tunnel is the instrument</h2>
+      <p><b>Turn and play</b>Every note you catch sounds in its place. Miss, and the orchestra loses its voices.</p>
+      <p><b>Dodge the red</b>Walls arrive in time with the music. Leap, graze their edges and chain notes to reach Ecstasy.</p>
+    </div>
+  </section>
+  <section class="caminos">
+    <img loading="lazy" src="../img/caminos.webp" width="1600" height="900" alt="The tunnel splits into two gates, one turquoise and one magenta, with the ship about to enter">
+    <div class="dentro">
+      <h2>The tunnel splits</h2>
+      <p><b class="sereno">Turquoise, calm</b>Follow the melody and breathe. There are fewer walls, and a lost voice comes back.</p>
+      <p><b class="bravo">Magenta, bold</b>One step aside: more walls, and notes worth double. Take no hits and there is a prize.</p>
+    </div>
+  </section>
+  <section class="caminos">
+    <img loading="lazy" src="../img/radio.webp" width="1600" height="900" alt="The ship Raven flies at night between lit buildings and red walls">
+    <div class="dentro">
+      <h2>Turn on the radio</h2>
+      <p><b class="sereno">156 songs, ten stations</b>Bach’s Toccata as metal, La cucaracha as salsa, Joplin’s ragtime, Greensleeves as lo-fi. You play them, with the game’s own instruments.</p>
+      <p><b class="bravo">Three stars each</b>Reach the end, catch nearly every note and complete its mission: without a hit, in the dark, by heart.</p>
+    </div>
+  </section>
+  <section class="caminos">
+    <img loading="lazy" src="../img/nochebuena.webp" width="1600" height="900" alt="The ship flies among snowy firs and strings of lights, under a violet sky">
+    <div class="dentro">
+      <h2>It does Christmas too</h2>
+      <p><b class="sereno">A station of carols</b>Silent Night on the piano, Campana sobre campana as a rumba, Jingle Bells in 8-bit and Carol of the Bells as trance.</p>
+      <p><b class="bravo">With a prize</b>Finish four and the Snow paint is yours.</p>
+    </div>
+  </section>
+  <section class="hangar">
+    <div class="dentro">
+      <h2>Ten ships, ten ways to sound</h2>
+      <img id="nave" src="../img/nave-4.webp" width="960" height="720" alt="The ship Phoenix, white and orange, on the hangar platform">
+      <div><h3 id="nombre">Phoenix</h3><p id="rasgo">Rises again once, but Ecstasy fills more slowly.</p><div id="flota"></div></div>
+    </div>
+  </section>
+  <section class="piezas">
+    <div class="dentro"><h2>The Work: twelve pieces you already know</h2><ol id="lista"></ol></div>
+    <div class="mundos">
+      <img loading="lazy" src="../img/vuelo-2.webp" width="1280" height="720" alt="Flight through a green and gold tunnel beside a piano keyboard">
+      <img loading="lazy" src="../img/vuelo-3.webp" width="1280" height="720" alt="Flight through a tunnel of circuits and equalisers">
+      <img loading="lazy" src="../img/vuelo-5.webp" width="1280" height="720" alt="Flight among lanterns and fans under an orange sky">
+      <img loading="lazy" src="../img/vuelo-4.webp" width="1280" height="720" alt="Flight through a tunnel of tiles">
+    </div>
+  </section>
+  <section class="instalar" id="instalar">
+    <div class="dentro">
+      <h2>It takes a minute to install</h2>
+      <div class="pasos">
+        <div><h3>Windows</h3><ol><li>Download the installer and open it.</li><li>If “Windows protected your PC” appears, press <em>More info</em> and then <em>Run anyway</em>.</li><li>It opens by itself and stays on your desktop.</li></ol><p>The warning appears because the game is new and does not carry a paid certificate. Rather not install anything? <a href="https://github.com/ByCentero/sonave/releases/latest/download/SONAVE-windows.zip">Get the zip</a>.</p></div>
+        <div><h3>Linux</h3><ol><li>Download the AppImage.</li><li>Allow it to run: <code>chmod +x SONAVE-linux.AppImage</code></li><li>Open it with a double click.</li></ol><p>If your system does not open AppImages, <a href="https://github.com/ByCentero/sonave/releases/latest/download/SONAVE-linux.tar.gz">get the tar.gz</a>, unpack it and open <code>sonave</code>.</p></div>
+      </div>
+      <div class="bien"><p>New versions of the game arrive by themselves when you open it, and your records stay where they are. It plays just as well offline.</p><p>No account, no ads, no purchases, and it collects none of your data. Only people with a tester code can send problem reports, and they see what is sent before sending it.</p></div>
+    </div>
+  </section>
+</main>
+<footer><div class="dentro"><span>SONAVE © 2026 Centero. All rights reserved.</span><span><a href="https://github.com/ByCentero/sonave/releases">All versions</a> &nbsp; <a href="https://github.com/ByCentero/sonave/issues">Report a problem</a></span></div></footer>
+<script>{
+const naves=[["Feather", "No tricks: it is all up to you."], ["Swan", "Voices return sooner, but Ecstasy is shorter."], ["Raven", "Grazes are worth double, but notes must be spot on."], ["Hummingbird", "The multiplier climbs sooner, but it has one voice less."], ["Phoenix", "Rises again once, but Ecstasy fills more slowly."], ["Opus", "Longer Ecstasy, but every miss costs more breath."], ["Swallow", "Leaps recharge at once, but powers are shorter."], ["Manta", "A shield at the start of each piece, but Ecstasy fills more slowly."], ["Dragonfly", "Powers last much longer, but leaps recharge slowly."], ["Comet", "Everything goes faster and is worth more."]];
+const $=q=>document.querySelector(q),flota=$('#flota');
+naves.forEach(([n],i)=>{const b=document.createElement('button');b.type='button';b.textContent=n;b.setAttribute('aria-pressed',i===4);b.onclick=()=>{$('#nave').src=`../img/nave-${i}.webp`;$('#nave').alt=`The ship ${n} on the hangar platform`;$('#nombre').textContent=n;$('#rasgo').textContent=naves[i][1];for(const o of flota.children)o.setAttribute('aria-pressed',o===b)};flota.append(b)});
+const piezas=[["Ode to Joy", "Beethoven · classical"], ["Für Elise", "Beethoven · piano"], ["Spring", "Vivaldi · violins"], ["Turkish March", "Mozart · piano and drum"], ["Canon in D", "Pachelbel · trance"], ["In the Hall of the Mountain King", "Grieg · techno that speeds up"], ["Korobeiniki", "Russian folk · balalaika and 8-bit"], ["Swan Lake", "Tchaikovsky · drum and bass"], ["Spanish Romance", "Spanish guitar"], ["El Vito", "Andalusian folk · handclaps and cajón"], ["Habanera", "Bizet · reggaeton"], ["Carmen Overture", "Bizet · the Toreador, and the Metronome returns"]];
+for(const [n,d] of piezas){const l=document.createElement('li'),s=document.createElement('span');s.textContent=d;l.append(n,s);$('#lista').append(l)}
+const so=/Windows/.test(navigator.userAgent)?'win':/Linux/.test(navigator.userAgent)&&!/Android/.test(navigator.userAgent)?'linux':'';
+$(`[data-so=${so||'win'}]`).classList.add('tuyo');if(so==='linux')$('.bajar').prepend($('[data-so=linux]'));
+const v=$('#fondo');if(!matchMedia('(prefers-reduced-motion:reduce)').matches&&!navigator.connection?.saveData){v.src='../img/fondo.mp4';v.play().catch(()=>{})}
+}</script>
+</body>
+</html>
